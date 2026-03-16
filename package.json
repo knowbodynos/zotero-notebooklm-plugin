@@ -1,0 +1,30 @@
+{
+  "name": "zotero-notebooklm-plugin",
+  "version": "1.0.0",
+  "description": "Export Zotero items to NotebookLM notebooks",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "typecheck": "tsc --noEmit",
+    "dev": "tsc --noEmit --watch",
+    "setup-python": "cd python && uv sync && uv run playwright install chromium",
+    "start-server": "cd python && uv run uvicorn server:app --port 5847",
+    "package": "node scripts/package.js"
+  },
+  "keywords": [
+    "zotero",
+    "notebooklm",
+    "plugin",
+    "export"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.27.4",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

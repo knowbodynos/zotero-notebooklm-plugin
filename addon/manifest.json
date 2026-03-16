@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "NotebookLM Exporter",
+  "version": "1.0.0",
+  "description": "Export Zotero items to NotebookLM notebooks",
+  "author": "",
+  "homepage_url": "https://github.com/yourusername/zotero-notebooklm-plugin",
+  "applications": {
+    "zotero": {
+      "id": "notebooklm-exporter@example.com",
+      "update_url": "https://raw.githubusercontent.com/yourusername/zotero-notebooklm-plugin/main/update.json",
+      "strict_min_version": "8.0",
+      "strict_max_version": "*"
+    }
+  }
+}

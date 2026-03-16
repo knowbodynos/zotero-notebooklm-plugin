@@ -1,0 +1,11 @@
+[project]
+name = "zotero-notebooklm-backend"
+version = "1.0.0"
+description = "Python backend for Zotero NotebookLM Plugin"
+requires-python = ">=3.10"
+dependencies = [
+    "notebooklm-py[browser]>=0.2.0",
+    "fastapi>=0.104.0",
+    "uvicorn>=0.24.0",
+    "pydantic>=2.0.0",
+]
